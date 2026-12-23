@@ -158,7 +158,7 @@ Where LinkedIn's own pages disagree, the facts file says so. If a decision depen
 
 ## Works with the other toolkits
 
-Names, the spend file and the decision log use the same format as [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) and its sister toolkits, so LinkedIn, Google and Meta can sit in one report.
+Names, the spend file and the decision log use the same format as [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit), so LinkedIn, Google and Meta can sit in one report.
 
 ## Limits
 
