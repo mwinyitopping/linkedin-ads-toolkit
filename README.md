@@ -91,7 +91,7 @@ Take out names and personal details first. A contact list stays on your computer
 
 ### Describe your business once (optional)
 
-Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
 
 - **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
 - **In Claude Code,** it stays in your folder. Start Claude in that folder.
@@ -169,7 +169,7 @@ Where LinkedIn's own pages disagree, the facts file says so. If a decision depen
 
 ## Works with the other toolkits
 
-Names, the spend file and the decision log use the same format as [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit), so LinkedIn, Google and Meta can sit in one report.
+Names, the spend file and the decision log use the same format as [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit), so they can sit in one report. [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) names campaigns the same way.
 
 ## Limits
 
