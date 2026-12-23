@@ -1,0 +1,14 @@
+{
+  "name": "linkedin-ads-toolkit",
+  "owner": {
+    "name": "Mwinyi Topping"
+  },
+  "description": "Fifteen Claude skills to plan, build, run and check LinkedIn Ads.",
+  "plugins": [
+    {
+      "name": "linkedin-ads-toolkit",
+      "source": "./",
+      "description": "Strategy, audiences, ABM, tracking, naming, copy, lead forms, messaging, Thought Leader Ads, video, events, bidding, pacing, audit and incrementality for LinkedIn Ads."
+    }
+  ]
+}

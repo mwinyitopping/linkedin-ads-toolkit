@@ -1,0 +1,21 @@
+{
+  "name": "linkedin-ads-toolkit",
+  "version": "1.0.0",
+  "description": "Fifteen LinkedIn Ads skills for B2B and the B2C cases that fit: strategy, audiences, ABM, conversion tracking, naming, ad copy, lead forms, messaging, Thought Leader Ads, video and Connected TV, events, bidding, pacing, audit and incrementality. Facts checked December 2026.",
+  "author": {
+    "name": "Mwinyi Topping"
+  },
+  "license": "MIT",
+  "keywords": [
+    "linkedin-ads",
+    "b2b",
+    "abm",
+    "lead-generation",
+    "paid-social",
+    "marketing",
+    "ppc",
+    "thought-leader-ads",
+    "incrementality",
+    "b2c"
+  ]
+}
