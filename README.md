@@ -20,6 +20,8 @@ Fifteen skills that help Claude plan, build, run and check LinkedIn Ads. You bri
 
 ## The skills
 
+New here? Start with [Business setup](skills/business-setup/SKILL.md). You describe the business once, and every skill below reads it. [How it works](#describe-your-business-once-optional).
+
 | Stage | Skill | Ask | You get |
 |-|-|-|-|
 | **Plan** | [Strategy](skills/linkedin-ads-strategy/SKILL.md) | "Should we be on LinkedIn, and what does 6,000 a month buy?" | A yes or no, the most a lead can cost, and a plan small enough for the budget |
@@ -57,7 +59,7 @@ Claude's help pages say plugins work on every plan. On a Team or Enterprise plan
 
 **Only want one skill?** Download it and upload it in the same place. If Claude refuses it there, use Customize, then Skills, then the plus button, then Create skill, then Upload a skill.
 
-[Strategy](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-ads-strategy.zip) · [Audience builder](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-audience-builder.zip) · [ABM planner](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-abm-planner.zip) · [Conversion tracking](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-conversion-tracking.zip) · [Campaign naming](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-campaign-naming.zip) · [Ad copy](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-ad-copy.zip) · [Lead forms](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-lead-forms.zip) · [Messaging ads](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-messaging-ads.zip) · [Thought Leader Ads](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-thought-leader-ads.zip) · [Video and Connected TV](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-video-ctv.zip) · [Event ads](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-event-ads.zip) · [Bidding and budget](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-bidding-budget.zip) · [Pacing](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-pacing.zip) · [Ads audit](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-ads-audit.zip) · [Incrementality test](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-incrementality-test.zip)
+[Strategy](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-ads-strategy.zip) · [Audience builder](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-audience-builder.zip) · [ABM planner](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-abm-planner.zip) · [Conversion tracking](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-conversion-tracking.zip) · [Campaign naming](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-campaign-naming.zip) · [Ad copy](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-ad-copy.zip) · [Lead forms](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-lead-forms.zip) · [Messaging ads](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-messaging-ads.zip) · [Thought Leader Ads](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-thought-leader-ads.zip) · [Video and Connected TV](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-video-ctv.zip) · [Event ads](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-event-ads.zip) · [Bidding and budget](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-bidding-budget.zip) · [Pacing](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-pacing.zip) · [Ads audit](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-ads-audit.zip) · [Incrementality test](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/linkedin-incrementality-test.zip) · [Business setup](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/business-setup.zip)
 
 ### In Claude Code
 
@@ -67,6 +69,64 @@ Claude's help pages say plugins work on every plan. On a Team or Enterprise plan
 ```
 
 This runs on your own computer, so you need Python 3.9 or newer there. Check with `python3 --version`. Then open the folder with your exports and ask.
+
+### In Codex, Microsoft Copilot or Gemini
+
+The skills use the open SKILL.md format, which these apps read too. The steps come from each company's own help pages, read on 23 December 2026.
+
+<details>
+<summary><b>Codex</b>: the whole toolkit at once</summary>
+
+1. Open a terminal and paste these two lines. They need the [Codex CLI](https://github.com/openai/codex).
+
+   ```
+   codex plugin marketplace add mwinyitopping/linkedin-ads-toolkit
+   codex plugin add linkedin-ads-toolkit@linkedin-ads-toolkit
+   ```
+
+2. Restart Codex or the ChatGPT desktop app.
+3. Open the folder with your exports and ask. To name a skill, type `$` in the CLI or `@` in the app, then pick it.
+
+The scripts run on your own computer, so you need Python 3.9 or newer. OpenAI says its IDE extension does not support plugins. Sources: [plugins](https://learn.chatgpt.com/docs/plugins), [adding a marketplace](https://developers.openai.com/plugins/build/plugins), [skills](https://learn.chatgpt.com/docs/build-skills).
+
+</details>
+
+<details>
+<summary><b>Microsoft Copilot</b>: one skill at a time, Premium only</summary>
+
+1. Download a skill from the list below. Do not unzip it.
+2. In Copilot, open **Home**, right-click **Agents**, and choose **More agents**.
+3. Open **Add**, choose **Upload skill**, and pick the ZIP.
+4. Check the name and description, then save.
+5. Start a chat, pick the skill under Agents & Skills, attach your export, and ask.
+
+Microsoft says skills need Microsoft Copilot (Premium). It accepts Python scripts, without internet access. You also need permission to open Agents & Skills, so ask your admin if you do not see it. Sources: [adding skills](https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot), [what scripts can do](https://learn.microsoft.com/en-us/plugins/build-copilot-chat-skills).
+
+</details>
+
+<details>
+<summary><b>Gemini</b>: one skill at a time</summary>
+
+1. Download a skill from the list below. Do not unzip it.
+2. On [gemini.google.com](https://gemini.google.com), open **Customize**, then **Skills**.
+3. Click **Create**, then **Upload**. Pick the ZIP, click **Open**, then **Upload**.
+4. Review it and click **Create**.
+5. In a chat, type `/`, pick the skill, attach your export, and ask.
+
+Google says you must be 18 or over and signed in. It says scripts can run, but not ones that need the internet. Sources: [bringing skills from other apps](https://support.google.com/gemini/answer/18977944), [using skills](https://support.google.com/gemini/answer/17094296).
+
+</details>
+
+<details>
+<summary><b>Downloads for Copilot and Gemini</b></summary>
+
+These ZIPs hold the same skills as the ones for Claude, packed the way Copilot and Gemini ask for. Start with Business setup and the one or two you need.
+
+[Strategy](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-ads-strategy.zip) · [Audience builder](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-audience-builder.zip) · [ABM planner](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-abm-planner.zip) · [Conversion tracking](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-conversion-tracking.zip) · [Campaign naming](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-campaign-naming.zip) · [Ad copy](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-ad-copy.zip) · [Lead forms](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-lead-forms.zip) · [Messaging ads](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-messaging-ads.zip) · [Thought Leader Ads](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-thought-leader-ads.zip) · [Video and Connected TV](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-video-ctv.zip) · [Event ads](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-event-ads.zip) · [Bidding and budget](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-bidding-budget.zip) · [Pacing](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-pacing.zip) · [Ads audit](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-ads-audit.zip) · [Incrementality test](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/linkedin-incrementality-test.zip) · [Business setup](https://github.com/mwinyitopping/linkedin-ads-toolkit/raw/main/downloads/gemini-copilot/business-setup.zip)
+
+</details>
+
+**Check the numbers.** When a skill uses a script, ask: "Did the script run? Paste its raw output." If it did not run, do not rely on the numbers. Attach `about-business.md` to each new chat, unless the app works in your folder.
 
 ### Why does it mention Python?
 
@@ -86,6 +146,15 @@ Claude runs it for you. In the app it runs on Claude's side. The calculators wor
 Take out names and personal details first. A contact list stays on your computer in Claude Code. In the app it is uploaded to Claude, so check your own privacy rules.
 
 **In the app, keep your decision log.** Files made in one chat do not follow you to the next. If you let Claude log a decision, download `growth-log.csv` and attach it next time. In Claude Code it stays in your folder.
+
+### Describe your business once (optional)
+
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
+
+- **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
+- **In Claude Code,** it stays in your folder. Start Claude in that folder.
+
+What you say in the chat wins over the file, and Claude points out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
 
 ### Can Claude connect to LinkedIn Ads directly?
 
@@ -158,7 +227,7 @@ Where LinkedIn's own pages disagree, the facts file says so. If a decision depen
 
 ## Works with the other toolkits
 
-Names, the spend file and the decision log use the same format as [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit), so LinkedIn, Google and Meta can sit in one report.
+Names, the spend file and the decision log use the same format as [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit), so they can sit in one report. [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) names campaigns the same way.
 
 ## Limits
 
@@ -171,7 +240,7 @@ Names, the spend file and the decision log use the same format as [google-ads-to
 
 Found a fact that is out of date? Open an issue with the link to LinkedIn's page.
 
-Shared files live in `shared/`. Edit them there, then run:
+Shared files live in `shared/`. `skills/business-setup` and the line about `about-business.md` in each skill are the same in every toolkit, so change them everywhere or not at all. After an edit, run:
 
 ```
 ./sync-shared.sh
