@@ -1,6 +1,6 @@
 ---
 name: linkedin-conversion-tracking
-description: "Set up or fix LinkedIn conversion tracking: Insight Tag, Conversions API, lead forms, CRM stages, qualified leads optimization, attribution windows, double counting, and why LinkedIn's numbers do not match the CRM or analytics. Use for LinkedIn conversions, MQL or SQL signals, Revenue Attribution Report, or tracking audits."
+description: "Set up or fix LinkedIn conversion tracking: Insight Tag, Conversions API, lead forms, CRM stages, qualified leads optimization, attribution windows, double counting, and why LinkedIn's numbers do not match the CRM or analytics. Use for LinkedIn conversions, MQL or SQL signals, Revenue Attribution Report, tracking audits, or connecting HubSpot, Typeform, Calendly, Contact Form 7 or WPForms."
 ---
 
 # LinkedIn Conversion Tracking
@@ -33,6 +33,7 @@ If the change happened on one date, look for what changed that day before anythi
 - Name one main conversion. It should be the latest stage that happens often enough and soon enough to learn from. Keep later stages for reporting.
 - For a long cycle, send qualified leads back with the lead's own ID or hashed email plus the click ID. They must arrive within 30 days of the lead for LinkedIn to optimize on them.
 - Do not change the window to make results look better. Set it to how long people take to act, then leave it.
+- **Form or booking tool** (HubSpot, Typeform, Calendly, Contact Form 7, WPForms or another): give the steps for their tool from `references/form-tools.md`, with the links, one method per form, and the one submission check at the end of that file. Do not write tracking code for a tool that has a built-in connection.
 - Lead forms do not fire the website tag. They are a separate count.
 - Put UTM tags on every ad, with the ad set name, so analytics and the CRM can tell ads apart.
 - Consent comes first in the EU and UK. Ask what the consent banner does before the tag loads.
@@ -54,7 +55,7 @@ You already know marketing. The script is here so the numbers are right, and the
 - If an input is missing, take the natural reading, and say in one line what changes if it is wrong.
 - Say what the data cannot show, in one short list near the end.
 - Leave out script names, checks that passed, and rules that do not affect them.
-- State a LinkedIn rule only if it is in `references/linkedin-facts.md`. Otherwise say it needs checking. Never invent a benchmark.
+- State a LinkedIn rule only if it is in `references/linkedin-facts.md` or `references/form-tools.md`. Otherwise say it needs checking. Never invent a benchmark.
 - 400 to 700 words is usual, not counting copy you wrote for them.
 
 ## Log it
