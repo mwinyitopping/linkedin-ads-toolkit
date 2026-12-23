@@ -27,7 +27,7 @@ New here? Start with [Business setup](skills/business-setup/SKILL.md). You descr
 | **Plan** | [Strategy](skills/linkedin-ads-strategy/SKILL.md) | "Should we be on LinkedIn, and what does 6,000 a month buy?" | A yes or no, the most a lead can cost, and a plan small enough for the budget |
 |  | [Audience builder](skills/linkedin-audience-builder/SKILL.md) | "Our leads are junk. Who should we target?" | Exact include and exclude settings, with a size check |
 |  | [ABM planner](skills/linkedin-abm-planner/SKILL.md) | "Plan ads for this list of accounts" | A clean list, what the budget can carry, messages by role, and a fair test |
-|  | [Conversion tracking](skills/linkedin-conversion-tracking/SKILL.md) | "LinkedIn says 90 leads, the CRM says 40" | Where the gap comes from, or a setup sheet |
+|  | [Conversion tracking](skills/linkedin-conversion-tracking/SKILL.md) | "LinkedIn says 90 leads, the CRM says 40" | Where the gap comes from, or a setup sheet. Includes [setup steps for form tools](shared/form-tools.md) such as HubSpot and Calendly |
 |  | [Campaign naming](skills/linkedin-campaign-naming/SKILL.md) | "Clean up these names" | New names that match Google and Meta, and what a rename breaks |
 | **Build** | [Ad copy](skills/linkedin-ad-copy/SKILL.md) | "Write three ads for this guide" | Ads with different angles, checked against LinkedIn's lengths |
 |  | [Lead forms](skills/linkedin-lead-forms/SKILL.md) | "Leads are cheap and sales hates them" | The form as you type it in, and where leads are lost |

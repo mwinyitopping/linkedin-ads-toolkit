@@ -23,3 +23,4 @@ give pace.py linkedin-pacing
 for name in linkedin-ads-strategy linkedin-ad-copy linkedin-lead-forms linkedin-messaging-ads linkedin-video-ctv linkedin-event-ads; do
   cp shared/ad-specs.md "skills/$name/references/"
 done
+cp shared/form-tools.md skills/linkedin-conversion-tracking/references/
