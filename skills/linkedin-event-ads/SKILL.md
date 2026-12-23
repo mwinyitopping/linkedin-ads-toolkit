@@ -9,6 +9,8 @@ A registration is not an attendee, and an attendee is not a buyer. Plan back fro
 
 Scripts need Python 3.9 or newer and nothing else. `SKILL` means the folder this file is in. Run them from the folder with the user's files. If Python is not available, say so and do not guess the statistics.
 
+If `about-business.md` is in the folder, the attachments or the project, read it first and do not ask for what it answers. What the user says or exports now wins over it: point out differences. Flag any figure you use from it that is undated, over 90 days old or for a past month. No file is fine.
+
 ## Work it backwards
 
 Meetings wanted / share of attendees who take one / share of registrants who show up = registrations needed. Use their own past events. Without any, state your assumption in plain sight and show a low and a high case. If you show what a better audience would bring, remember that it usually costs more for each registration, and that the email list does not change.

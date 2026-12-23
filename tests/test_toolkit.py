@@ -183,7 +183,7 @@ class Lists(Files):
 class Package(unittest.TestCase):
     def test_every_skill_is_complete(self):
         folders = [f for f in SKILLS.iterdir() if f.is_dir()]
-        self.assertEqual(len(folders), 15)
+        self.assertEqual(len(folders), 16)
         for folder in folders:
             text = (folder / "SKILL.md").read_text(encoding="utf-8")
             self.assertIn(f"\nname: {folder.name}\n", text)
@@ -193,6 +193,20 @@ class Package(unittest.TestCase):
             self.assertLess(len(text.split()), 1000)
             for path in re.findall(r"(?:scripts|references)/[\w-]+\.\w+", text):
                 self.assertTrue((folder / path).exists(), f"{folder.name} misses {path}")
+
+    def test_business_file(self):
+        """Every skill reads the business file with the same words, and only the setup skill writes it."""
+        lines = set()
+        for path in ROOT.glob("skills/*/SKILL.md"):
+            text = path.read_text(encoding="utf-8")
+            if path.parent.name == "business-setup":
+                self.assertEqual([p.name for p in path.parent.iterdir()], ["SKILL.md"])
+                continue
+            found = [line for line in text.split("\n") if "about-business.md" in line]
+            self.assertEqual(len(found), 1, path)
+            self.assertLess(text.index(found[0]), text.index("\n## "), path)
+            lines.add(found[0])
+        self.assertEqual(len(lines), 1)
 
     def test_copies_match_shared(self):
         for copy in SKILLS.glob("*/*/*"):
