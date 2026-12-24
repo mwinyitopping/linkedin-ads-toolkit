@@ -24,3 +24,6 @@ for name in linkedin-ads-strategy linkedin-ad-copy linkedin-lead-forms linkedin-
   cp shared/ad-specs.md "skills/$name/references/"
 done
 cp shared/form-tools.md skills/linkedin-conversion-tracking/references/
+for name in linkedin-conversion-tracking linkedin-campaign-naming; do
+  cp shared/campaign-id.md "skills/$name/references/"
+done

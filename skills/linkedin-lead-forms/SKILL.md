@@ -31,7 +31,7 @@ python3 SKILL/scripts/audit.py export.csv --max-cost 600 --crm crm.csv
 - **Match the promise.** The ad, the form headline and the thank you message should name the same thing. Say plainly if a salesperson will call.
 - **Form or page?** A form for a simple ask. A page when people need to understand the product first, or when quality matters more than volume. If unsure, split the same ad and audience and compare on qualified leads.
 - **Follow up fast.** Send leads to the CRM automatically. A daily download is a day lost. Name who calls, how soon, and what they say first: the thing the person asked for.
-- Add hidden fields for the ad set and the offer, so the CRM knows where each lead came from.
+- Add hidden fields for the ad set and the offer, so the CRM knows where each lead came from. If they use campaign IDs such as `idea014`, add that ID too, with one form for each idea.
 - Link the privacy policy and add a consent box where the law needs one. That part is for their legal team.
 
 ## Shape of a good answer

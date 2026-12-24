@@ -194,6 +194,11 @@ class Package(unittest.TestCase):
             for path in re.findall(r"(?:scripts|references)/[\w-]+\.\w+", text):
                 self.assertTrue((folder / path).exists(), f"{folder.name} misses {path}")
 
+    def test_campaign_id_page(self):
+        text = (ROOT / "shared/campaign-id.md").read_text(encoding="utf-8")
+        for name in ("linkedin-conversion-tracking", "linkedin-campaign-naming"):
+            self.assertEqual((ROOT / "skills" / name / "references/campaign-id.md").read_text(encoding="utf-8"), text, name)
+
     def test_form_tools_copy_and_sources(self):
         """The guide sits in the tracking skill, and its links are the tools' and platforms' own pages."""
         import re
