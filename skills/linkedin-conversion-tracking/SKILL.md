@@ -35,7 +35,7 @@ If the change happened on one date, look for what changed that day before anythi
 - Do not change the window to make results look better. Set it to how long people take to act, then leave it.
 - **Form or booking tool** (HubSpot, Typeform, Calendly, Contact Form 7, WPForms, Marketo Engage or another): give the steps for their tool from `references/form-tools.md`, with the links, one method per form, and the one submission check at the end of that file. Do not write tracking code for a tool that has a built-in connection.
 - Lead forms do not fire the website tag. They are a separate count.
-- Put UTM tags on every ad, with the ad set name, so analytics and the CRM can tell ads apart.
+- Put UTM tags on every ad, with the ad set name, so analytics and the CRM can tell ads apart. To follow one idea across channels, add a campaign ID as `references/campaign-id.md` describes.
 - Consent comes first in the EU and UK. Ask what the consent banner does before the tag loads.
 - Test with one real submission: seen by the tag, by LinkedIn, and by the CRM, once each. Allow up to 72 hours.
 

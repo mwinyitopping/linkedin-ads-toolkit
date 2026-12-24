@@ -22,6 +22,8 @@ Test:      Type | Mode | Segment | Market | TEST | Variable | YYYYMM
 
 The ad set carries the full name because audience, place and spend are set there. **Segment** and **Market** use the same values as Google and Meta, so results can be compared across platforms.
 
+If the same idea runs in several channels, give it one ID and put it last in the ad name: `SlowReports | v1 | idea014`. The other names stay as they are. `references/campaign-id.md` has the link, form and CRM steps. Offer it when they ask which idea brings customers, not every time.
+
 | Part | Values |
 |-|-|
 | Type, the ad format | `Image`, `Video`, `Carousel`, `Document`, `Event`, `ThoughtLeader`, `Conversation`, `Message`, `Text`, `Spotlight`, `Follower`, `Job`, `CTV`, `Flexible` |

@@ -28,7 +28,7 @@ New here? Start with [Business setup](skills/business-setup/SKILL.md). You descr
 |  | [Audience builder](skills/linkedin-audience-builder/SKILL.md) | "Our leads are junk. Who should we target?" | Exact include and exclude settings, with a size check |
 |  | [ABM planner](skills/linkedin-abm-planner/SKILL.md) | "Plan ads for this list of accounts" | A clean list, what the budget can carry, messages by role, and a fair test |
 |  | [Conversion tracking](skills/linkedin-conversion-tracking/SKILL.md) | "LinkedIn says 90 leads, the CRM says 40" | Where the gap comes from, or a setup sheet. Includes [setup steps for form tools](shared/form-tools.md) such as HubSpot and Calendly |
-|  | [Campaign naming](skills/linkedin-campaign-naming/SKILL.md) | "Clean up these names" | New names that match Google and Meta, and what a rename breaks |
+|  | [Campaign naming](skills/linkedin-campaign-naming/SKILL.md) | "Clean up these names" | New names that match Google and Meta, what a rename breaks, and [one ID per idea](shared/campaign-id.md) from ad to CRM |
 | **Build** | [Ad copy](skills/linkedin-ad-copy/SKILL.md) | "Write three ads for this guide" | Ads with different angles, checked against LinkedIn's lengths |
 |  | [Lead forms](skills/linkedin-lead-forms/SKILL.md) | "Leads are cheap and sales hates them" | The form as you type it in, and where leads are lost |
 |  | [Messaging ads](skills/linkedin-messaging-ads/SKILL.md) | "Should we send conversation ads?" | A verdict, then the full message tree |
@@ -149,7 +149,7 @@ Take out names and personal details first. A contact list stays on your computer
 
 ### Describe your business once (optional)
 
-Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals and who approves budgets. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
+Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
 
 - **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
 - **In Claude Code,** it stays in your folder. Start Claude in that folder.
@@ -240,7 +240,7 @@ Names, the spend file and the decision log use the same format as [google-ads-to
 
 Found a fact that is out of date? Open an issue with the link to LinkedIn's page.
 
-Shared files live in `shared/`. `skills/business-setup` and the line about `about-business.md` in each skill are the same in every toolkit, so change them everywhere or not at all. After an edit, run:
+Shared files live in `shared/`. `skills/business-setup`, `shared/campaign-id.md` and the line about `about-business.md` in each skill are the same in every toolkit, so change them everywhere or not at all. After an edit, run:
 
 ```
 ./sync-shared.sh
