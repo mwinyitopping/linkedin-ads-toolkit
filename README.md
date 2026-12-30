@@ -1,4 +1,4 @@
-![LinkedIn Ads Toolkit: fifteen Claude skills to plan, build, run and check LinkedIn Ads](assets/banner.png)
+![LinkedIn Ads Toolkit: fifteen skills to plan, build, run and check LinkedIn Ads](assets/banner.png)
 
 <p align="center">
   <a href="#the-skills">Skills</a> ·
@@ -10,7 +10,7 @@
 
 # LinkedIn Ads Toolkit
 
-Fifteen skills that help Claude plan, build, run and check LinkedIn Ads. You bring an export and a question. You get a decision, the numbers under it, and something you can paste into Campaign Manager.
+Fifteen skills that help your AI assistant plan, build, run and check LinkedIn Ads. You bring an export and a question. You get a decision, the numbers under it, and something you can paste into Campaign Manager. They work in Claude, Codex, Copilot and Gemini.
 
 - **It says no when LinkedIn is wrong for you.** LinkedIn is expensive reach by job. When the job does not decide who buys, the skills say so and point elsewhere.
 - **It follows the lead to the customer.** Ad sets are judged on leads your sales team accepts, not on the cheapest form fill.
@@ -43,6 +43,8 @@ New here? Start with [Business setup](skills/business-setup/SKILL.md). You descr
 ## How to use this
 
 You do not write code, and you do not need to learn commands. You install it once, then ask questions in plain words.
+
+Pick your app: [Claude](#in-the-claude-app-web-or-desktop), [Claude Code](#in-claude-code), or [Codex, Copilot and Gemini](#in-codex-microsoft-copilot-or-gemini).
 
 ### In the Claude app (web or desktop)
 
@@ -132,7 +134,7 @@ These ZIPs hold the same skills as the ones for Claude, packed the way Copilot a
 
 Most of these skills come with a small calculator, written in Python. AI models can slip when they do statistics in their head. With the calculator, the same data gives the same numbers every time, and anyone can check how they were worked out.
 
-Claude runs it for you. In the app it runs on Claude's side. The calculators work only on the files you give them, need nothing else installed, and never go online.
+Your AI app runs it for you. In the Claude app it runs on Claude's side. The calculators work only on the files you give them, need nothing else installed, and never go online.
 
 ### What to bring
 
@@ -149,12 +151,12 @@ Take out names and personal details first. A contact list stays on your computer
 
 ### Describe your business once (optional)
 
-Ask Claude: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
+Ask: "Set up my business file." It asks a few questions and writes `about-business.md`, one page with what you sell, your margin, what a customer is worth, your goals, who approves budgets, and examples you liked and rejected. Every skill here reads it, so you do not answer the same questions again. The same file works with [google-ads-toolkit](https://github.com/mwinyitopping/google-ads-toolkit), [meta-ads-toolkit](https://github.com/mwinyitopping/meta-ads-toolkit) and [growth-marketing-toolkit](https://github.com/mwinyitopping/growth-marketing-toolkit).
 
 - **In the Claude app,** a file does not follow you to the next chat. Download it, then attach it each time. Or create a [project](https://claude.ai/projects), add the file to its project knowledge, and start your chats there. After a change, replace the old copy. ([Claude's steps](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects), read on 23 December 2026)
 - **In Claude Code,** it stays in your folder. Start Claude in that folder.
 
-What you say in the chat wins over the file, and Claude points out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
+What you say in the chat wins over the file, and the skills point out old figures. Keep passwords, customer names and contact details out of it. Anyone you share the file or the project with can read your margins.
 
 ### Can Claude connect to LinkedIn Ads directly?
 
