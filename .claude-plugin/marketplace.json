@@ -3,7 +3,7 @@
   "owner": {
     "name": "Mwinyi Topping"
   },
-  "description": "Fifteen Claude skills to plan, build, run and check LinkedIn Ads.",
+  "description": "Fifteen skills to plan, build, run and check LinkedIn Ads.",
   "plugins": [
     {
       "name": "linkedin-ads-toolkit",
