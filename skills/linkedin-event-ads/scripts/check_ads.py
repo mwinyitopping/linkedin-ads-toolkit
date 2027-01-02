@@ -16,7 +16,7 @@ from growth_common import InputError, read_rows
 
 # (stays readable, LinkedIn's limit). From references/ad-specs.md, checked December 2026.
 LIMITS = {
-    "image": {"intro": (150, None), "headline": (70, None), "description": (70, None)},
+    "image": {"intro": (150, 3000), "headline": (70, 200), "description": (70, 300)},
     "video": {"intro": (150, 600), "headline": (70, 200)},
     "carousel": {"intro": (150, 255), "card": (45, 45)},
     "document": {"intro": (150, None), "headline": (70, None)},
